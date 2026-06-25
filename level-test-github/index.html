@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>English Level Test | 51Talk</title>
+    <link rel="stylesheet" href="style.css?v=31" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <section id="intro-screen" class="screen intro-screen">
+        <div class="brand-line">
+          <img src="assets/51talk-logo.png" alt="51Talk" class="brand-mark" />
+          <div>
+            <strong>51Talk</strong>
+            <span>International English Level Check</span>
+          </div>
+        </div>
+        <img src="assets/51talk-logo.png" alt="" class="watermark" aria-hidden="true" />
+        <div class="intro-grid">
+          <div class="intro-copy">
+            <div class="language-switch" role="group" aria-label="Language">
+              <button class="language-option active" type="button" data-lang="en">English</button>
+              <button class="language-option" type="button" data-lang="ar" dir="rtl">العربية</button>
+            </div>
+            <p class="eyebrow" data-i18n="introEyebrow">About 10 minute level check</p>
+            <h1 data-i18n="introTitle">English Level Test</h1>
+            <p class="lead">
+              <span data-i18n="introLead">Find the best English level for you in just a few minutes.</span>
+            </p>
+            <div class="intro-stats" aria-label="Test overview">
+              <span><strong>6–30</strong> <span data-i18n="statQuestions">questions</span></span>
+              <span><strong>3</strong> <span data-i18n="statSkills">skill areas</span></span>
+              <span><strong>Level 0–7</strong> <span data-i18n="statMatching">level match</span></span>
+            </div>
+            <button id="start-test" class="primary-button" data-i18n="startButton">Start Test</button>
+          </div>
+          <div class="intro-panel" aria-hidden="true">
+            <img src="assets/custom/home-hero.png" alt="" onerror="this.onerror=null;this.src='assets/school-life.svg';" />
+          </div>
+        </div>
+      </section>
+
+      <section id="test-screen" class="screen test-screen hidden">
+        <header class="test-header">
+          <div>
+            <p id="part-label" class="eyebrow">Part 1</p>
+            <h2 id="part-title">Vocabulary</h2>
+          </div>
+          <div class="progress-summary">
+            <span id="question-count">1 / 24</span>
+            <div class="progress-track" aria-hidden="true">
+              <div id="progress-bar" class="progress-bar"></div>
+            </div>
+          </div>
+        </header>
+
+        <article id="question-card" class="question-card" aria-live="polite"></article>
+
+        <div class="navigation-row">
+          <button id="back-button" class="secondary-button" data-i18n="backButton">Back</button>
+          <button id="next-button" class="primary-button" disabled>Next</button>
+        </div>
+      </section>
+
+      <section id="result-screen" class="screen result-screen hidden">
+        <div id="result-content"></div>
+      </section>
+    </main>
+
+    <div id="export-mount" aria-hidden="true"></div>
+
+    <script src="questions-data.js"></script>
+    <script src="script.js?v=31"></script>
+  </body>
+</html>
