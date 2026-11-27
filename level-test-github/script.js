@@ -1217,7 +1217,7 @@ function buildReportMarkup(result, exportMode) {
       <article id="${exportMode ? "report-card-export" : "report-card"}" class="result-card">
         <img src="assets/51talk-logo.png" alt="" class="report-watermark" />
         <section class="result-hero">
-          <img src="assets/51talk-logo.png" alt="51Talk" class="report-logo" />
+          <img src="assets/51talk-logo.png" alt="Ruwaud" class="report-logo" />
           <div>
             <p class="eyebrow">${t("resultEyebrow")} <span class="arabic-text" dir="rtl">${t("resultEyebrowAr")}</span></p>
             <h2>${t("recommendedLevel")} <span class="arabic-text" dir="rtl">${t("recommendedLevelAr")}</span></h2>
@@ -1293,7 +1293,7 @@ function buildReportMarkup(result, exportMode) {
                     </div>
                   </div>
                   <p id="image-status">${t("imagePreparing")}</p>
-                  <img id="result-save-image" alt="51Talk English Level Test result" class="hidden" />
+                  <img id="result-save-image" alt="Ruwaud English Level Test result" class="hidden" />
                 </div>
               </section>`
         }
@@ -1381,7 +1381,7 @@ function drawEnglishReportBlock(ctx, result, nextBand, top) {
 
   ctx.fillStyle = "#8aa0b8";
   ctx.font = "24px Arial";
-  ctx.fillText("51Talk English Level Test", 72, y + 18);
+  ctx.fillText("Ruwaud English Level Test", 72, y + 18);
   return y + 58;
 }
 
@@ -1413,7 +1413,7 @@ function drawArabicReportBlock(ctx, result, nextBand, top) {
 
   ctx.fillStyle = "#8aa0b8";
   ctx.font = "24px Arial";
-  drawRtlText(ctx, "51Talk English Level Test", 1428, y + 18, 600, 32);
+  drawRtlText(ctx, "Ruwaud English Level Test", 1428, y + 18, 600, 32);
   return y + 58;
 }
 
@@ -1553,7 +1553,7 @@ function drawCanvasLogo(ctx, x, y, width, height) {
   ctx.font = "800 52px Arial";
   ctx.textAlign = "center";
   ctx.textBaseline = "middle";
-  ctx.fillText("51Talk", x + width / 2, y + height / 2 + 2);
+  ctx.fillText("Ruwaud", x + width / 2, y + height / 2 + 2);
   ctx.textAlign = "left";
   ctx.textBaseline = "alphabetic";
 }
@@ -1680,7 +1680,7 @@ function buildResultText(result) {
   if (!result) return "";
 
   return [
-    "51Talk English Level Test",
+    "Ruwaud English Level Test",
     "",
     `Recommended Level: ${result.label}`,
     `CEFR: ${result.cefr}`,
